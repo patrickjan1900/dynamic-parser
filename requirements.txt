@@ -1,0 +1,8 @@
+docling==2.157.0
+paddleocr==3.8.0
+python-dotenv
+pymongo
+requests
+numpy
+opencv-python-headless
+PyMuPDF
